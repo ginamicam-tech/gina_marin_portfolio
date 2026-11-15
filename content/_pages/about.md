@@ -1,9 +1,9 @@
 ---
 cover:
   size: half
-  src: "/content/media/thesis/body-interface-title-montage.png"
-  alt: >-
-    Black-and-white montage from the thesis presentation, combining a body and its reflection with digital interface graphics
+  type: video
+  src: "/content/media/about-heart-installation.mp4"
+  alt: Heart installation in motion
 title: Gina Marin
 show_eyebrow: false
 permalink: "/about/"

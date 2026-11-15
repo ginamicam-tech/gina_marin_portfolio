@@ -1,9 +1,9 @@
 ---
 cover:
   size: half
-  type: video
-  src: "/content/media/about-heart-installation.mp4"
-  alt: Heart installation in motion
+  src: "/content/media/about-printmaking-workshop.jpg"
+  alt: Gina Marin working with participants at a printmaking press
+  position: 50% 45%
 title: Gina Marin
 show_eyebrow: false
 permalink: "/about/"

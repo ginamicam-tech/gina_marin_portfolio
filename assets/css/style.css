@@ -218,3 +218,11 @@ h1,h2,h3,h4,h5,h6,button,input,select,textarea,.eyebrow,.site-header,.site-foote
 @media(max-aspect-ratio:4/5){
   .page-cover>img[src$="/afuk-entrance.png"],.featured-link>img[src$="/afuk-entrance.png"]{object-fit:contain;object-position:50% 12%!important;background:#000}
 }
+
+.media-grid--paired{gap:clamp(12px,1.4vw,20px)}
+.media-grid--paired img{display:block;width:100%}
+@media(min-width:701px){
+  .media-grid--paired{display:flex;flex-wrap:wrap}
+  /* Two photos per row, sharing the available width in proportion to their aspect ratios. */
+  .media-grid--paired>figure{flex:var(--ratio,1) 1 0;min-width:34%}
+}

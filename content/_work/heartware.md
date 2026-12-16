@@ -21,35 +21,52 @@ back_url: /work/
 cover:
   type: image
   src: /content/media/heartware/cover.jpg
+  width: 1280
+  height: 976
   alt: Heartware suspended against a dark wall, its mesh illuminated in red and white
   credit: Photography by Gina Marin
+gallery_layout: paired
 media:
   - type: image
-    src: /content/media/heartware/visitors.jpg
-    alt: Visitors silhouetted beneath Heartware on board illutron
-    credit: Photography by Gina Marin
-  - type: image
-    src: /content/media/heartware/interior.jpg
-    alt: Red light from the sculpture filling the interior of the barge
-    credit: Photography by Gina Marin
-  - type: image
-    src: /content/media/heartware/structure.jpg
-    alt: Detail of translucent tubing and wire mesh
-    credit: Photography by Gina Marin
-  - type: image
     src: /content/media/heartware/mesh.jpg
+    width: 1280
+    height: 870
     alt: Curved metal framework and cables beneath the illuminated mesh
     credit: Photography by Gina Marin
   - type: image
-    src: /content/media/heartware/deck.jpg
-    alt: Heartware suspended beside the railings on the deck
+    src: /content/media/heartware/visitors.jpg
+    width: 1280
+    height: 1920
+    alt: Visitors silhouetted beneath Heartware on board illutron
     credit: Photography by Gina Marin
   - type: image
     src: /content/media/heartware/waterfront.jpg
+    width: 1280
+    height: 1964
     alt: The illuminated heart against the lights of the waterfront
     credit: Photography by Gina Marin
   - type: image
+    src: /content/media/heartware/interior.jpg
+    width: 946
+    height: 1329
+    alt: Red light from the sculpture filling the interior of the barge
+    credit: Photography by Gina Marin
+  - type: image
+    src: /content/media/heartware/deck.jpg
+    width: 1280
+    height: 1550
+    alt: Heartware suspended beside the railings on the deck
+    credit: Photography by Gina Marin
+  - type: image
+    src: /content/media/heartware/structure.jpg
+    width: 1280
+    height: 870
+    alt: Detail of translucent tubing and wire mesh
+    credit: Photography by Gina Marin
+  - type: image
     src: /content/media/heartware/night.jpg
+    width: 1280
+    height: 870
     alt: Side view of the sculpture glowing violet and red
     credit: Photography by Gina Marin
 ---

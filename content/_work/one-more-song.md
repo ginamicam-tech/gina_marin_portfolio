@@ -55,6 +55,12 @@ media:
     src: /content/media/one-more-song/7152.jpg
     alt: Pianist singing into a microphone
   - type: image
+    src: /content/media/one-more-song/songbook.png
+    alt: What’s your song? Scan to sing along. QR code for the shared songbook.
+  - type: image
+    src: /content/media/one-more-song/heartware-poster.jpg
+    alt: Heartware poster by the installation inviting visitors to support independent art in Copenhagen
+  - type: image
     src: /content/media/one-more-song/7226.jpg
     alt: Blue light travelling through the translucent tubes of Heartware
   - type: image
@@ -62,7 +68,7 @@ media:
     alt: AFUK Copenhagen graphic with Heartware lit in red
     layout: full-width
   - type: image
-    src: /content/media/one-more-song/cover.jpg
+    src: /content/media/one-more-song/piano-bar.jpg
     alt: One More Song poster with the singers and Heartware in red, yellow and blue
   - type: image
     src: /content/media/one-more-song/organisers.jpg
@@ -70,6 +76,6 @@ media:
 ---
 *More Heart, More Human* was the idea behind *One More Song*, a pop-up piano bar I co-organised with Gina Mobilia at AFUK. For me, the appeal of a pop-up is the chance to change how people share a space, even if it’s just for one evening.
 
-We gave everyone a songbook. As Gina Mobilia and Juanchi Biedma played familiar songs in English and Spanish, people could follow the lyrics, join in for a chorus or sing from the first line. The words were already on the page. How each song would sound depended on everyone in the room.
+“What’s your song?” was our invitation. A QR code opened the songbook on people’s phones. As Gina Mobilia and Juanchi Biedma played familiar songs in English and Spanish, people could follow the lyrics, join in for a chorus or sing from the first line. The words were already on the page. How each song would sound depended on everyone in the room.
 
 Beside the spiral staircase, [*Heartware*](/work/heartware/), the light sculpture I made with Mads Høbye, glowed above the tables. I liked the idea of a single illuminated heart hanging over so many voices.

@@ -22,9 +22,9 @@ back_label: "← Work"
 back_url: /work/
 cover:
   type: image
-  src: /content/media/one-more-song/afuk-entrance.png
-  position: 58% 37%
-  alt: Illuminated red AFUK letters above the entrance in Copenhagen at night
+  src: /content/media/one-more-song/7118.jpg
+  position: 4% 79%
+  alt: Guests chatting under strings of lights beside Heartware at AFUK
 credits:
   - role: Organisation
     name: Gina Marin & Gina Mobilia
@@ -36,8 +36,8 @@ credits:
     name: AFUK, Copenhagen
 media:
   - type: image
-    src: /content/media/one-more-song/7118.jpg
-    alt: Guests chatting under strings of lights beside Heartware at AFUK
+    src: /content/media/one-more-song/afuk-entrance.png
+    alt: Illuminated red AFUK letters above the entrance in Copenhagen at night
     layout: full-width
   - type: image
     src: /content/media/one-more-song/7115.jpg

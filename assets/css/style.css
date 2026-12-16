@@ -215,8 +215,13 @@ h1,h2,h3,h4,h5,h6,button,input,select,textarea,.eyebrow,.site-header,.site-foote
   .media-grid--compact img[src$="/one-more-song/7226.jpg"]{aspect-ratio:1484/2100;object-fit:cover}
   .media-grid--compact img[src$="/one-more-song/organisers.jpg"]{aspect-ratio:1117/1408;object-fit:cover}
 }
-@media(max-aspect-ratio:4/5){
-  .page-cover>img[src$="/afuk-entrance.png"],.featured-link>img[src$="/afuk-entrance.png"]{object-fit:contain;object-position:50% 12%!important;background:#000}
+@media(min-width:761px){
+  img[src$="/one-more-song/7118.jpg"] + .work-cover-caption,
+  img[src$="/one-more-song/7118.jpg"] + .featured-caption{padding-left:34vw;padding-right:0}
+  img[src$="/one-more-song/7118.jpg"] + .featured-caption{bottom:100px}
+}
+@media(max-width:760px){
+  img[src$="/one-more-song/7118.jpg"] + .featured-caption .featured-summary{display:none}
 }
 
 .media-grid--paired{gap:clamp(12px,1.4vw,20px)}

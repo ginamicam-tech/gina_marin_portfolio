@@ -22,21 +22,21 @@ cover:
   src: /content/media/light-up-illutron/DSC08176.jpg
   position: 40% 42%
   alt: A performer in silhouette against the illuminated side of the barge
-  caption: Cybernetica · The Bug Apparatus, 21 November
+  caption: Cybernetica · The Bug Apparatus
 gallery_layout: square-grid
 media:
   - type: image
     src: /content/media/light-up-illutron/DSC06435.jpg
     alt: Visitors warming their hands by the fire on the quay
-    caption: Double Vision · 17 October
+    caption: Double Vision
   - type: image
     src: /content/media/light-up-illutron/DSC06885.jpg
     alt: A crew member adjusting a luminous wing
-    caption: Installing Dragonflies · 7 November
+    caption: Installing Dragonflies
   - type: image
     src: /content/media/light-up-illutron/DSC06894.jpg
     alt: Two translucent dragonflies glowing violet and blue
-    caption: Dragonflies · 7 November
+    caption: Dragonflies
   - type: image
     src: /content/media/light-up-illutron/DSC08127.jpg
     alt: A performer fitting a mirrored helmet below deck
@@ -66,7 +66,7 @@ media:
       - src: /content/media/light-up-illutron/quay.mp4
         type: video/mp4
     poster: /content/media/light-up-illutron/20261121_180812~2.jpg
-    caption: Light Up illutron · 21 November 2026
+    caption: Light Up illutron
     fallback: Video documentation of Light Up illutron.
 ---
 I co-organised *Light Up illutron*, an evening of performance, projection and light installations on Copenhagen’s waterfront. For weeks, volunteers and crew had spent Saturdays repairing the [barge](/work/illutron/) and rebuilding its façade lighting through *Meet & Build*. On 21 November, we invited the public to the quay to switch on the lights together.

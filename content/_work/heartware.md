@@ -5,13 +5,14 @@ name: Heartware
 card_label: Sculptural light installation
 type: project
 year: 2026
+publication_order: 1
 question: Where does the body end when technology becomes part of its anatomy?
 summary: In Heartware, Gina Marin and Mads Høbye use programmed light to trace the anatomy of a heart through layers of metal mesh.
 context: Sculptural light installation · Copenhagen · 2026
 listing_context: Copenhagen · 2026
 role: Artists · Gina Marin & Mads Høbye
 tags: [installation, light, creative technology, artistic research]
-filter_groups: [projects-production]
+filter_groups: [art-research]
 permalink: /work/heartware/
 order: 0
 featured: true
@@ -62,7 +63,7 @@ We made the work during the restoration of [illutron](/work/illutron/), a former
 
 ## Exhibitions and support
 
-*Heartware* premiered aboard illutron on 21 November 2026 as part of [*Light Up illutron*](/work/light-up-illutron/). We also exhibited the installation at AFUK in Copenhagen during *One More Song*, an event I co-organised.
+*Heartware* premiered aboard illutron on 21 November 2026 as part of [*Light Up illutron*](/work/light-up-illutron/). We also exhibited the installation at AFUK in Copenhagen during [*One More Song*](/work/one-more-song/), an event I co-organised with Gina Mobilia.
 
 The project received funding from illutron through its support for creative projects.
 

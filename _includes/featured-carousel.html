@@ -1,5 +1,10 @@
 {% assign featured_sort = page.featured_work.sort | default: 'year' %}
-{% assign featured_work = site.work | sort: featured_sort %}
+{% if featured_sort == 'year' %}
+  {% include work-chronology.html %}
+  {% assign featured_work = entries %}
+{% else %}
+  {% assign featured_work = site.work | sort: featured_sort %}
+{% endif %}
 {% if page.featured_work.reverse %}{% assign featured_work = featured_work | reverse %}{% endif %}
 {% assign featured_work = featured_work | where: 'featured', true %}
 {% if featured_work.size > 0 %}
@@ -8,7 +13,7 @@
     {% for entry in featured_work %}
     <div class="featured-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ featured_work.size }}">
       <a class="featured-link" href="{{ entry.url | relative_url }}">
-        <img src="{{ entry.cover.src | default: '/content/media/placeholder.png' | relative_url }}" alt="{{ entry.cover.alt | escape }}" style="object-position: {{ entry.cover.position | default: '50% 50%' | escape }}" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+        <img src="{{ entry.cover.src | default: '/content/media/placeholder.png' | relative_url }}" alt="{{ entry.cover.alt | escape }}" style="{% if entry.cover.fit == 'contain' %}object-fit:contain; {% endif %}object-position: {{ entry.cover.position | default: '50% 50%' | escape }}" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
         <div class="featured-caption wrap">
           {% if entry.question %}<p class="eyebrow"><span class="featured-highlight">{{ entry.name | default: entry.title | escape }}</span></p>{% endif %}
           <h2><span class="featured-highlight">{{ entry.question | default: entry.name | default: entry.title | escape }}</span></h2>

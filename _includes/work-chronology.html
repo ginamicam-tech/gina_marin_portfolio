@@ -1,0 +1,8 @@
+  {% capture chronology %}{% for entry in site.work %}{{ entry.year_start | default: entry.year }}|{{ entry.publication_order | default: 0 }}|{{ entry.key }}{% unless forloop.last %}::{% endunless %}{% endfor %}{% endcapture %}
+  {% assign chronology = chronology | split: '::' | sort %}
+  {% assign entries = site.work | where: 'key', '' %}
+  {% for dated_key in chronology %}
+    {% assign entry_key = dated_key | split: '|' | last %}
+    {% assign dated_entry = site.work | where: 'key', entry_key %}
+    {% assign entries = entries | concat: dated_entry %}
+  {% endfor %}

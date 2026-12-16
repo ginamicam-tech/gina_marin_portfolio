@@ -2,14 +2,7 @@
 {% assign sort_key = selection.sort | default: 'order' %}
 {% assign entries = site.work | sort: sort_key %}
 {% if sort_key == 'year' %}
-  {% capture chronology %}{% for entry in site.work %}{{ entry.year_start | default: entry.year }}|{{ entry.key }}{% unless forloop.last %}::{% endunless %}{% endfor %}{% endcapture %}
-  {% assign chronology = chronology | split: '::' | sort %}
-  {% assign entries = site.work | where: 'key', '' %}
-  {% for dated_key in chronology %}
-    {% assign entry_key = dated_key | split: '|' | last %}
-    {% assign dated_entry = site.work | where: 'key', entry_key %}
-    {% assign entries = entries | concat: dated_entry %}
-  {% endfor %}
+  {% include work-chronology.html %}
 {% endif %}
 {% if selection.reverse %}{% assign entries = entries | reverse %}{% endif %}
 {% assign shown = 0 %}
@@ -50,7 +43,7 @@
         {% assign thumbnail_zoom = nil %}
       {% endif %}
       <a class="work-thumbnail" href="{{ entry.url | relative_url }}" tabindex="-1" aria-hidden="true">
-        <img src="{{ thumbnail_src | relative_url }}" alt="" loading="lazy" decoding="async" style="object-position: {{ entry.thumbnail.position | default: entry.cover.position | default: '50% 50%' | escape }}{% if thumbnail_zoom %}; transform: scale({{ thumbnail_zoom | escape }}); transform-origin: {{ thumbnail_zoom_origin | escape }}{% endif %}">
+        <img src="{{ thumbnail_src | relative_url }}" alt="" loading="lazy" decoding="async" style="{% if entry.cover.fit == 'contain' %}object-fit:contain; {% endif %}object-position: {{ entry.thumbnail.position | default: entry.cover.position | default: '50% 50%' | escape }}{% if thumbnail_zoom %}; transform: scale({{ thumbnail_zoom | escape }}); transform-origin: {{ thumbnail_zoom_origin | escape }}{% endif %}">
       </a>
       <div class="work-card-copy">
       <p class="work-card-context">

@@ -5,8 +5,9 @@ name: Light Up illutron
 card_label: Cultural production & public programme
 type: project
 year: 2026
+publication_order: 2
 order: 115
-featured: false
+featured: true
 filter_groups: [projects-production]
 tags: [production, communication, photography, installation]
 permalink: /work/light-up-illutron/

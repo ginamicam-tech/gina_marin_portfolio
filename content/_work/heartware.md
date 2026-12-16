@@ -62,7 +62,7 @@ We made the work during the restoration of [illutron](/work/illutron/), a former
 
 ## Exhibitions and support
 
-*Heartware* premiered aboard illutron on 21 November 2026 as part of *Light Up illutron*. We also exhibited the installation at AFUK in Copenhagen during *One More Song*, an event I co-organised.
+*Heartware* premiered aboard illutron on 21 November 2026 as part of [*Light Up illutron*](/work/light-up-illutron/). We also exhibited the installation at AFUK in Copenhagen during *One More Song*, an event I co-organised.
 
 The project received funding from illutron through its support for creative projects.
 

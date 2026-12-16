@@ -7,6 +7,11 @@
 {% endif %}
 {% if page.featured_work.reverse %}{% assign featured_work = featured_work | reverse %}{% endif %}
 {% assign featured_work = featured_work | where: 'featured', true %}
+{% if page.featured_work.lead %}
+  {% assign lead_work = featured_work | where: 'key', page.featured_work.lead %}
+  {% assign other_work = featured_work | where_exp: 'item', 'item.key != page.featured_work.lead' %}
+  {% assign featured_work = lead_work | concat: other_work %}
+{% endif %}
 {% if featured_work.size > 0 %}
 <section class="featured-carousel" aria-label="Featured projects" aria-roledescription="carousel" data-featured-carousel>
   <div class="featured-track" tabindex="0" aria-label="Featured projects. Use left and right arrow keys to browse.">

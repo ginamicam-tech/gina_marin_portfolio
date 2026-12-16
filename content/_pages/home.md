@@ -6,6 +6,7 @@ title: What happens between an idea and an initiative?
 permalink: "/"
 work_areas: true
 featured_work:
+  lead: heartware
   featured: true
   sort: year
   reverse: true

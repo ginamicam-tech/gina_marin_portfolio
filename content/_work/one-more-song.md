@@ -14,8 +14,8 @@ permalink: /work/one-more-song/
 context: AFUK, Copenhagen · 9 December 2026
 listing_context: AFUK, Copenhagen · 2026
 role: Co-organiser and exhibiting artist
-question: What happens when the whole room sings along with the band?
-summary: At our pop-up piano bar at AFUK, a shared songbook invited everyone to shape the music, one voice at a time.
+question: Where does my voice end when we sing together?
+summary: At AFUK, a songbook on our phones became an invitation to listen to one another and sing with live musicians.
 gallery_layout: compact
 show_cover_in_gallery: false
 back_label: "← Work"
@@ -74,8 +74,10 @@ media:
     src: /content/media/one-more-song/organisers.jpg
     alt: Gina Mobilia and Gina Marin together beneath Heartware
 ---
-*More Heart, More Human* was the idea behind *One More Song*, a pop-up piano bar I co-organised with Gina Mobilia at AFUK. For me, the appeal of a pop-up is the chance to change how people share a space, even if it’s just for one evening.
+In [*Body.Interface*](/work/body-interface/), I ask where the body ends. Singing brings that question close. I feel my voice vibrating in my chest, yet what I hear is already mixed with the voices around me. I take a breath, listen for a cue and come back in at a slightly different volume.
 
-“What’s your song?” was our invitation. A QR code opened the songbook on people’s phones. As Gina Mobilia and Juanchi Biedma played familiar songs in English and Spanish, people could follow the lyrics, join in for a chorus or sing from the first line. The words were already on the page. How each song would sound depended on everyone in the room.
+*More Heart, More Human* was the idea behind *One More Song*, a pop-up piano bar I co-organised with Gina Mobilia at AFUK. What interests me about creating pop-up events here is how, for one evening, a group of strangers can shape a space together. We started with a simple invitation printed on a card. “What’s your song?”
 
-Beside the spiral staircase, [*Heartware*](/work/heartware/), the light sculpture I made with Mads Høbye, glowed above the tables. I liked the idea of a single illuminated heart hanging over so many voices.
+A QR code opened the songbook on our phones. Gina Mobilia and Juanchi Biedma played familiar songs in English and Spanish. Each person could choose when to lend their voice, whether for a single chorus or the whole song. The lyrics were on the screen. To find our place in the music, we had to listen to each other.
+
+Above the tables hung [*Heartware*](/work/heartware/), the light sculpture I created with Mads Høbye. Its illuminated anatomy gave a visible form to something I could feel in the room as we sang together.

@@ -22,8 +22,8 @@ back_label: "← Work"
 back_url: /work/
 cover:
   type: image
-  src: /content/media/one-more-song/7118.jpg
-  position: 4% 79%
+  src: /content/media/one-more-song/7118-close.jpg
+  position: 6% 46%
   alt: Guests chatting under strings of lights beside Heartware at AFUK
 credits:
   - role: Organisation

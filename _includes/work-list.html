@@ -43,7 +43,7 @@
         {% assign thumbnail_zoom = nil %}
       {% endif %}
       <a class="work-thumbnail" href="{{ entry.url | relative_url }}" tabindex="-1" aria-hidden="true">
-        <img src="{{ thumbnail_src | relative_url }}" alt="" loading="lazy" decoding="async" style="{% if entry.cover.fit == 'contain' %}object-fit:contain; {% endif %}object-position: {{ entry.thumbnail.position | default: entry.cover.position | default: '50% 50%' | escape }}{% if thumbnail_zoom %}; transform: scale({{ thumbnail_zoom | escape }}); transform-origin: {{ thumbnail_zoom_origin | escape }}{% endif %}">
+        <img src="{{ thumbnail_src | relative_url }}" alt="" loading="lazy" decoding="async" style="object-position: {{ entry.thumbnail.position | default: entry.cover.position | default: '50% 50%' | escape }}{% if thumbnail_zoom %}; transform: scale({{ thumbnail_zoom | escape }}); transform-origin: {{ thumbnail_zoom_origin | escape }}{% endif %}">
       </a>
       <div class="work-card-copy">
       <p class="work-card-context">

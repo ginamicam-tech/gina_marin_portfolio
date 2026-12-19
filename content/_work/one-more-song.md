@@ -1,7 +1,7 @@
 ---
 key: one-more-song
-title: One More Song
-name: One More Song
+title: One More Song - AFUK
+name: One More Song - AFUK
 card_label: Participatory music event
 type: project
 year: 2026

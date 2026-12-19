@@ -209,11 +209,14 @@ h1,h2,h3,h4,h5,h6,button,input,select,textarea,.eyebrow,.site-header,.site-foote
 @media(max-width:900px){.collective-photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.collective-photos,.collective-posters{grid-template-columns:minmax(0,1fr)}.collective-documentation{margin-block:40px 48px}}
 
-.media-grid--compact{gap:clamp(10px,1.3vw,18px)}
+.media-grid--compact{--gap:clamp(10px,1.3vw,18px);gap:var(--gap)}
 .media-grid--compact img{display:block;width:100%}
 @media(min-width:701px){
   .media-grid--compact img[src$="/one-more-song/7226.jpg"]{aspect-ratio:1484/2100;object-fit:cover}
-  .media-grid--compact img[src$="/one-more-song/organisers.jpg"]{aspect-ratio:1117/1408;object-fit:cover}
+  /* Match the final poster and photograph in height without cropping either. */
+  .media-grid--compact:has(img[src$="/one-more-song/organisers-afuk.jpg"]){--offset:calc((200% + var(--gap)) * .0881)}
+  .media-grid--compact>figure:has(img[src$="/one-more-song/piano-bar.jpg"]){margin-right:var(--offset)}
+  .media-grid--compact>figure:has(img[src$="/one-more-song/organisers-afuk.jpg"]){margin-left:calc(-1 * var(--offset))}
 }
 @media(min-width:761px){
   img[src$="/one-more-song/7118-close.jpg"] + .work-cover-caption,

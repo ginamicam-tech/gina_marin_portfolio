@@ -71,7 +71,7 @@ media:
     src: /content/media/one-more-song/piano-bar.jpg
     alt: One More Song poster with the singers and Heartware in red, yellow and blue
   - type: image
-    src: /content/media/one-more-song/organisers.jpg
+    src: /content/media/one-more-song/organisers-afuk.jpg
     alt: Gina Mobilia and Gina Marin together beneath Heartware
 ---
 In [*Body.Interface*](/work/body-interface/), I ask where the body ends. Singing brings that question close. I feel my voice vibrating in my chest, yet what I hear is already mixed with the voices around me. I take a breath, listen for a cue and come back in at a slightly different volume.

@@ -7,7 +7,7 @@ type: project
 year: 2026
 publication_order: 1
 question: Where does the body end when technology becomes part of its anatomy?
-summary: In Heartware, Gina Marin and Mads Høbye use programmed light to trace the anatomy of a heart through layers of metal mesh.
+summary: In Heartware, the body extends as far as the light reaches. The walls and the people around us become part of its anatomy.
 context: Sculptural light installation · Copenhagen · 2026
 listing_context: Copenhagen · 2026
 role: Artists · Gina Marin & Mads Høbye
